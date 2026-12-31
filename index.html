@@ -80,7 +80,7 @@ function study(t) {
   $("list").hidden = true;
   const topic = `${S[subject].name}, ${grade}-րդ դասարան, ${t.title}. ${t.text}`;
   const info = el("div", "", "box");
-  info.append(el("h2", t.title), el("p", t.question), el("p", t.text));
+  info.append(el("h2", t.title), el("p", t.text, "answer"));
 
   const chat = el("div", "", "box");
   const input = el("textarea");
